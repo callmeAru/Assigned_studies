@@ -1,158 +1,133 @@
-# 📊 Assigned Studies | Python & Data Analytics
+# 📊 Python & Data Analytics – Case Studies
 
-A collection of hands-on Python exercises, analytical notebooks, and data analysis case studies documenting my journey into Data Analytics.
+A collection of practical exercises and case studies completed while learning Python and Data Analytics.
 
-This repository serves as a practical learning space where I explore Python, NumPy, Pandas, and SQL through exercises and real-world datasets. It focuses on applying concepts, exploring data, solving analytical problems, and understanding how raw data can be transformed into meaningful insights.
+This repository contains my hands-on work with different datasets, where I practise data manipulation, cleaning, statistical analysis, and extracting useful information from raw data.
 
-Rather than just learning concepts theoretically, I use these notebooks to practise, experiment, make mistakes, and improve my problem-solving approach.
+Each case study focuses on a different problem or dataset, helping me understand how Python libraries can be used to approach real-world analytical tasks.
 
----
+## 📚 Case Studies & Practical Work
 
-## 📚 Repository Contents
+### 1. NumPy
 
-### 1. NumPy Case Studies
+Practical exercises involving numerical operations and array-based data analysis.
 
-Practical exercises focusing on numerical computing, array manipulation, and statistical analysis.
+**Topics explored:**
+- Array creation and manipulation
+- Indexing and slicing
+- Mathematical and statistical operations
+- Boolean indexing and filtering
+- Conditional operations using `np.where()`
+- Sorting and ranking
+- Axis-based calculations
 
-| Notebook                                          | Description                                        |
-| ------------------------------------------------- | -------------------------------------------------- |
-| `employee_performance_and_salary_analytics.ipynb` | Employee performance and salary analysis.          |
-| `retail_sales_performance_analysis.ipynb`         | Retail sales performance and comparative analysis. |
-| `student_performance_analysis.ipynb`              | Student performance and academic analysis.         |
+### 2. Pandas – Data Analysis & Case Studies
 
-**Concepts Covered:**
+Hands-on exercises using Pandas to explore, manipulate, clean, and analyse structured datasets.
 
-* NumPy array creation and manipulation
-* Indexing and slicing
-* Statistical operations (`sum`, `mean`, `max`)
-* Boolean indexing
-* Conditional filtering using `np.where()`
-* Sorting and ranking
-* Axis-based operations
-* Percentage calculations
+| Notebook | Case Study / Description |
+|---|---|
+| `pandas_day1.ipynb` | Pandas fundamentals and DataFrame operations |
+| `Skillbridge.ipynb` | Course enrolment and learner feedback analysis |
+| `TechNova_emp.ipynb` | Employee data and salary analysis |
+| `brightpath.ipynb` | Practical data analysis exercises |
+| `retails.ipynb` | Retail sales data exploration |
+| `superstore_analysis.ipynb` | Superstore sales analysis |
+| `set1_student_exam.ipynb` | Student Exam Performance Analysis |
+| `set3_titanic.ipynb` | Titanic Passenger Manifest Analysis |
+| `employee_performance_and_salary_analytics.ipynb` | Employee performance and salary analytics |
+| `student_performance_analysis.ipynb` | Student performance analysis |
+| `retail_sales_performance_analysis.ipynb` | Retail sales performance analysis |
+| `dual_simple_casestudy.ipynb` | Additional Pandas case study exercises |
+| `hsopital.ipynb` | Hospital-related data analysis exercises |
 
-### 2. Pandas & Data Analysis
+**Concepts practised:**
 
-Practical exercises and case studies involving structured datasets, data exploration, cleaning, and exploratory data analysis (EDA).
+- DataFrame creation and inspection
+- `head()`, `tail()`, `info()` and `describe()`
+- Selecting data using `loc[]` and `iloc[]`
+- Filtering and sorting records
+- Handling missing values and duplicates
+- Data type conversion
+- Statistical calculations
+- `value_counts()` and percentage distribution
+- Grouping and aggregation using `groupby()`
+- Correlation and outlier detection using IQR
+- Creating new columns and categories
+- Combining DataFrames using `concat()`, `merge()` and `join()`
+- Pivot tables and cross-tabulation
+- Index operations using `set_index()` and `reset_index()`
+- Exporting cleaned datasets
 
-| Notebook                    | Description                                                    |
-| --------------------------- | -------------------------------------------------------------- |
-| `pandas_day1.ipynb`         | Introduction to Pandas and fundamental operations.             |
-| `Skillbridge.ipynb`         | Course enrolment and learner feedback analytics.               |
-| `TechNova_emp.ipynb`        | Employee records, salary analysis, and performance evaluation. |
-| `brightpath.ipynb`          | Practical data analysis case study.                            |
-| `retails.ipynb`             | Retail data analysis and sales exploration.                    |
-| `superstore_analysis.ipynb` | Superstore dataset analysis.                                   |
+### 3. Data Visualization
 
-**Case Studies & Practical Exercises:**
+Basic practice with Python visualization libraries.
 
-* Employee data analysis – TechNova
-* Hospital patient data analysis – CityCare
-* Retail sales analysis – FreshMart
-* Superstore sales and business performance analysis
+| Notebook | Description |
+|---|---|
+| `seaborn_libwork.ipynb` | Seaborn library practice |
 
-**Concepts Covered:**
+**Topics explored:**
+- Basic chart creation
+- Understanding data distributions
+- Visual representation of analytical results
 
-* Series and DataFrame creation
-* Data inspection and exploration
-* Indexing using `loc[]` and `iloc[]`
-* Data selection and filtering
-* Handling missing values
-* Duplicate detection and removal
-* Data type conversion
-* Sorting and ranking
-* Grouping and aggregation
-* Statistical analysis
-* Frequency distribution and percentage calculations
-* Correlation analysis
-* Outlier detection using the IQR method
-* Data cleaning and preprocessing
-* Feature engineering
-* Exporting cleaned datasets
-* Business insights and interpretation
+### 4. Retail Sales Analysis
 
-### 3. SQL & Database Practice
+A practical business-oriented analysis involving retail transaction data.
 
-SQL practice and database-related analytical exercises focused on retrieving, manipulating, and analysing structured data.
+**Areas explored:**
+- Dataset inspection and cleaning
+- Missing value and duplicate handling
+- Revenue calculation
+- Monthly revenue analysis
+- Category-wise revenue
+- Top-performing products
+- Region and category comparison using pivot tables
+- Average order value analysis
+- Comparing spending patterns across customer types
+- Understanding discount and order-value relationships
 
-**Topics Covered:**
+## 🛠️ Technologies & Libraries
 
-* SELECT, WHERE and ORDER BY
-* Aggregate functions
-* GROUP BY and HAVING
-* JOIN operations
-* Subqueries
-* Common Table Expressions (CTEs)
-* Window functions
-* Ranking and analytical functions
-* Business-oriented data analysis
-
----
-
-## 🛠️ Technologies & Tools
-
-| Technology       | Purpose                                     |
-| ---------------- | ------------------------------------------- |
-| Python           | Programming and data analysis               |
-| NumPy            | Numerical computing and array operations    |
-| Pandas           | Data manipulation, cleaning, and analysis   |
-| MySQL            | Relational database querying                |
-| Jupyter Notebook | Interactive development and experimentation |
-| Google Colab     | Cloud-based notebook environment            |
-| Git & GitHub     | Version control and project management      |
-
----
+| Technology | Usage |
+|---|---|
+| Python | Programming and data analysis |
+| NumPy | Numerical computing |
+| Pandas | Data manipulation and analysis |
+| Matplotlib | Data visualization |
+| Seaborn | Statistical data visualization |
+| Google Colab | Cloud-based notebook environment |
+| Git & GitHub | Version control |
 
 ## 🚀 Getting Started
 
-### Prerequisites
-
-Install Python and the required libraries.
-
-```bash
-pip install numpy pandas
-```
-
-### Clone the Repository
+Clone the repository:
 
 ```bash
 git clone https://github.com/callmeAru/Assigned_studies.git
-```
-
-Navigate to the project directory:
-
-```bash
 cd Assigned_studies
 ```
 
-### Running the Notebooks
+Install the required libraries:
 
-1. Open the repository using Jupyter Notebook or Google Colab.
-2. Select the notebook you want to explore.
-3. Make sure the required datasets are available in the appropriate directory.
-4. Execute the cells sequentially.
-5. Review the outputs and analytical findings.
+```bash
+pip install numpy pandas matplotlib seaborn
+```
 
----
+Open the notebooks using Jupyter Notebook or Google Colab.
+
+Make sure the corresponding CSV datasets are available before executing the notebooks.
 
 ## 🎯 Learning Objectives
 
-This repository represents my ongoing effort to become better at working with data and solving analytical problems.
+This repository reflects my progress in learning Python and working with data through practical exercises.
 
-Through these exercises and case studies, I aim to:
+I use these case studies to get more comfortable handling datasets, understand how different Pandas and NumPy operations work, and learn how to approach analytical problems step by step.
 
-* Build confidence in Python programming and independent problem-solving.
-* Understand numerical computing and data manipulation using NumPy.
-* Develop practical skills in Pandas for exploring, cleaning, and analysing datasets.
-* Learn how to identify patterns, trends, relationships, and anomalies in data.
-* Gain experience working with different types of real-world datasets.
-* Strengthen SQL skills for querying and analysing relational databases.
-* Improve my ability to interpret analytical results and communicate meaningful findings.
-* Develop a structured approach to solving data-related problems.
+Working with different datasets also helps me understand that data analysis involves more than just writing code. It requires checking data quality, choosing appropriate methods, interpreting results, and understanding what those results actually tell us.
 
-This repository is continuously evolving as I learn new concepts, explore different datasets, and take on more challenging analytical exercises.
-
----
+As I continue learning, I'll keep adding new exercises and case studies as I explore more concepts and techniques.
 
 ## 👨‍💻 Author
 
@@ -162,4 +137,4 @@ GitHub: [@callmeAru](https://github.com/callmeAru)
 
 ---
 
-⭐ Thanks for visiting! Feel free to explore the notebooks and follow along with my learning journey.
+*An ongoing collection of practical work, experiments, and learning in Python and Data Analytics.*
